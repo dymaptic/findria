@@ -42,7 +42,7 @@
     "@types/react": "^19.2.7",
     "@types/react-dom": "^19.2.3",
     "autoprefixer": "^10.4.23",
-    "dompurify": "^3.4.17",
+    "dompurify": "^3.5.0",
     "dotenv": "^17.2.3",
     "duckdb-async": "^1.4.2",
     "eslint": "^9.39.2",
